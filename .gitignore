@@ -1,0 +1,35 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# Node
+node_modules/
+dist/
+build/
+*.log
+.DS_Store
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.env
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.project
+.pydevproject
+
+# OS
+Thumbs.db
+desktop.ini
